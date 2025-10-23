@@ -1,0 +1,512 @@
+[Wed Nov 13 14:44:51.551600 2024] [ssl:warn] [pid 8724:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 14:44:51.611747 2024] [ssl:warn] [pid 8724:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 14:44:52.118276 2024] [mpm_winnt:notice] [pid 8724:tid 368] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Wed Nov 13 14:44:52.118276 2024] [mpm_winnt:notice] [pid 8724:tid 368] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Wed Nov 13 14:44:52.118276 2024] [core:notice] [pid 8724:tid 368] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Wed Nov 13 14:44:52.134268 2024] [mpm_winnt:notice] [pid 8724:tid 368] AH00418: Parent: Created child process 14728
+[Wed Nov 13 14:44:52.447927 2024] [ssl:warn] [pid 14728:tid 364] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 14:44:52.502231 2024] [ssl:warn] [pid 14728:tid 364] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 14:44:52.544835 2024] [mpm_winnt:notice] [pid 14728:tid 364] AH00354: Child: Starting 150 worker threads.
+[Wed Nov 13 14:56:00.210474 2024] [ssl:warn] [pid 18144:tid 384] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 14:56:00.274960 2024] [core:warn] [pid 18144:tid 384] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Nov 13 14:56:00.281738 2024] [ssl:warn] [pid 18144:tid 384] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 14:56:00.324614 2024] [mpm_winnt:notice] [pid 18144:tid 384] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Wed Nov 13 14:56:00.324614 2024] [mpm_winnt:notice] [pid 18144:tid 384] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Wed Nov 13 14:56:00.324614 2024] [core:notice] [pid 18144:tid 384] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Wed Nov 13 14:56:00.330658 2024] [mpm_winnt:notice] [pid 18144:tid 384] AH00418: Parent: Created child process 8240
+[Wed Nov 13 14:56:00.636700 2024] [ssl:warn] [pid 8240:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 14:56:00.701446 2024] [ssl:warn] [pid 8240:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 14:56:00.747102 2024] [mpm_winnt:notice] [pid 8240:tid 368] AH00354: Child: Starting 150 worker threads.
+[Wed Nov 13 14:57:02.923265 2024] [ssl:warn] [pid 7572:tid 392] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 14:57:02.993070 2024] [core:warn] [pid 7572:tid 392] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Nov 13 14:57:03.004354 2024] [ssl:warn] [pid 7572:tid 392] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 14:57:03.035723 2024] [mpm_winnt:notice] [pid 7572:tid 392] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Wed Nov 13 14:57:03.035723 2024] [mpm_winnt:notice] [pid 7572:tid 392] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Wed Nov 13 14:57:03.035723 2024] [core:notice] [pid 7572:tid 392] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Wed Nov 13 14:57:03.053367 2024] [mpm_winnt:notice] [pid 7572:tid 392] AH00418: Parent: Created child process 17804
+[Wed Nov 13 14:57:03.479855 2024] [ssl:warn] [pid 17804:tid 364] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 14:57:03.543258 2024] [ssl:warn] [pid 17804:tid 364] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 14:57:03.575207 2024] [mpm_winnt:notice] [pid 17804:tid 364] AH00354: Child: Starting 150 worker threads.
+[Wed Nov 13 14:58:02.102137 2024] [ssl:warn] [pid 6720:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 14:58:02.166041 2024] [core:warn] [pid 6720:tid 368] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Nov 13 14:58:02.166041 2024] [ssl:warn] [pid 6720:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 14:58:02.213382 2024] [mpm_winnt:notice] [pid 6720:tid 368] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Wed Nov 13 14:58:02.213382 2024] [mpm_winnt:notice] [pid 6720:tid 368] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Wed Nov 13 14:58:02.213382 2024] [core:notice] [pid 6720:tid 368] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Wed Nov 13 14:58:02.220556 2024] [mpm_winnt:notice] [pid 6720:tid 368] AH00418: Parent: Created child process 12712
+[Wed Nov 13 14:58:02.537267 2024] [ssl:warn] [pid 12712:tid 380] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 14:58:02.593693 2024] [ssl:warn] [pid 12712:tid 380] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 14:58:02.630269 2024] [mpm_winnt:notice] [pid 12712:tid 380] AH00354: Child: Starting 150 worker threads.
+[Wed Nov 13 14:58:31.398030 2024] [mpm_winnt:crit] [pid 12712:tid 380] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Wed Nov 13 14:59:28.261609 2024] [ssl:warn] [pid 10792:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 14:59:28.335228 2024] [core:warn] [pid 10792:tid 368] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Nov 13 14:59:28.337266 2024] [ssl:warn] [pid 10792:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 14:59:28.377721 2024] [mpm_winnt:notice] [pid 10792:tid 368] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Wed Nov 13 14:59:28.377721 2024] [mpm_winnt:notice] [pid 10792:tid 368] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Wed Nov 13 14:59:28.377721 2024] [core:notice] [pid 10792:tid 368] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Wed Nov 13 14:59:28.384915 2024] [mpm_winnt:notice] [pid 10792:tid 368] AH00418: Parent: Created child process 9972
+[Wed Nov 13 14:59:28.679027 2024] [ssl:warn] [pid 9972:tid 392] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 14:59:28.743266 2024] [ssl:warn] [pid 9972:tid 392] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 14:59:28.807605 2024] [mpm_winnt:notice] [pid 9972:tid 392] AH00354: Child: Starting 150 worker threads.
+[Wed Nov 13 15:02:41.429142 2024] [ssl:warn] [pid 14352:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 15:02:41.486417 2024] [core:warn] [pid 14352:tid 368] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Nov 13 15:02:41.492427 2024] [ssl:warn] [pid 14352:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 15:02:42.093575 2024] [mpm_winnt:notice] [pid 14352:tid 368] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Wed Nov 13 15:02:42.093575 2024] [mpm_winnt:notice] [pid 14352:tid 368] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Wed Nov 13 15:02:42.093575 2024] [core:notice] [pid 14352:tid 368] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Wed Nov 13 15:02:42.099758 2024] [mpm_winnt:notice] [pid 14352:tid 368] AH00418: Parent: Created child process 12492
+[Wed Nov 13 15:02:42.414167 2024] [ssl:warn] [pid 12492:tid 364] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 15:02:42.457064 2024] [ssl:warn] [pid 12492:tid 364] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 13 15:02:42.506638 2024] [mpm_winnt:notice] [pid 12492:tid 364] AH00354: Child: Starting 150 worker threads.
+[Tue Nov 19 14:36:27.462464 2024] [ssl:warn] [pid 6060:tid 392] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Nov 19 14:36:27.535310 2024] [core:warn] [pid 6060:tid 392] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Tue Nov 19 14:36:27.541329 2024] [ssl:warn] [pid 6060:tid 392] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Nov 19 14:36:28.128738 2024] [mpm_winnt:notice] [pid 6060:tid 392] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Tue Nov 19 14:36:28.128738 2024] [mpm_winnt:notice] [pid 6060:tid 392] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Tue Nov 19 14:36:28.128738 2024] [core:notice] [pid 6060:tid 392] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Tue Nov 19 14:36:28.142412 2024] [mpm_winnt:notice] [pid 6060:tid 392] AH00418: Parent: Created child process 15860
+[Tue Nov 19 14:36:28.476081 2024] [ssl:warn] [pid 15860:tid 364] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Nov 19 14:36:28.536897 2024] [ssl:warn] [pid 15860:tid 364] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Nov 19 14:36:28.640651 2024] [mpm_winnt:notice] [pid 15860:tid 364] AH00354: Child: Starting 150 worker threads.
+[Tue Nov 19 22:44:19.746614 2024] [ssl:warn] [pid 8972:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Nov 19 22:44:19.858159 2024] [core:warn] [pid 8972:tid 368] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Tue Nov 19 22:44:19.865667 2024] [ssl:warn] [pid 8972:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Nov 19 22:44:20.891558 2024] [mpm_winnt:notice] [pid 8972:tid 368] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Tue Nov 19 22:44:20.891558 2024] [mpm_winnt:notice] [pid 8972:tid 368] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Tue Nov 19 22:44:20.891558 2024] [core:notice] [pid 8972:tid 368] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Tue Nov 19 22:44:20.915945 2024] [mpm_winnt:notice] [pid 8972:tid 368] AH00418: Parent: Created child process 9476
+[Tue Nov 19 22:44:21.565375 2024] [ssl:warn] [pid 9476:tid 364] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Nov 19 22:44:21.647732 2024] [ssl:warn] [pid 9476:tid 364] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Nov 19 22:44:21.707230 2024] [mpm_winnt:notice] [pid 9476:tid 364] AH00354: Child: Starting 150 worker threads.
+[Thu Nov 21 08:45:56.705411 2024] [ssl:warn] [pid 22048:tid 388] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Nov 21 08:45:56.815169 2024] [core:warn] [pid 22048:tid 388] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Nov 21 08:45:56.815169 2024] [ssl:warn] [pid 22048:tid 388] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Nov 21 08:45:57.097571 2024] [mpm_winnt:notice] [pid 22048:tid 388] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Thu Nov 21 08:45:57.097571 2024] [mpm_winnt:notice] [pid 22048:tid 388] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Thu Nov 21 08:45:57.097571 2024] [core:notice] [pid 22048:tid 388] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Thu Nov 21 08:45:57.097571 2024] [mpm_winnt:notice] [pid 22048:tid 388] AH00418: Parent: Created child process 19720
+[Thu Nov 21 08:45:58.133422 2024] [ssl:warn] [pid 19720:tid 384] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Nov 21 08:45:58.258792 2024] [ssl:warn] [pid 19720:tid 384] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Nov 21 08:45:58.352923 2024] [mpm_winnt:notice] [pid 19720:tid 384] AH00354: Child: Starting 150 worker threads.
+[Thu Nov 21 13:06:17.880370 2024] [ssl:warn] [pid 20708:tid 396] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Nov 21 13:06:18.005761 2024] [core:warn] [pid 20708:tid 396] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Nov 21 13:06:18.021379 2024] [ssl:warn] [pid 20708:tid 396] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Nov 21 13:06:18.256923 2024] [mpm_winnt:notice] [pid 20708:tid 396] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Thu Nov 21 13:06:18.256923 2024] [mpm_winnt:notice] [pid 20708:tid 396] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Thu Nov 21 13:06:18.256923 2024] [core:notice] [pid 20708:tid 396] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Thu Nov 21 13:06:18.272545 2024] [mpm_winnt:notice] [pid 20708:tid 396] AH00418: Parent: Created child process 19320
+[Thu Nov 21 13:06:19.453771 2024] [ssl:warn] [pid 19320:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Nov 21 13:06:19.582571 2024] [ssl:warn] [pid 19320:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Nov 21 13:06:19.690218 2024] [mpm_winnt:notice] [pid 19320:tid 368] AH00354: Child: Starting 150 worker threads.
+[Thu Nov 21 22:12:17.606159 2024] [ssl:warn] [pid 17148:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Nov 21 22:12:17.726313 2024] [core:warn] [pid 17148:tid 372] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Nov 21 22:12:17.731212 2024] [ssl:warn] [pid 17148:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Nov 21 22:12:18.532995 2024] [mpm_winnt:notice] [pid 17148:tid 372] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Thu Nov 21 22:12:18.532995 2024] [mpm_winnt:notice] [pid 17148:tid 372] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Thu Nov 21 22:12:18.532995 2024] [core:notice] [pid 17148:tid 372] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Thu Nov 21 22:12:18.545924 2024] [mpm_winnt:notice] [pid 17148:tid 372] AH00418: Parent: Created child process 5112
+[Thu Nov 21 22:12:19.039027 2024] [ssl:warn] [pid 5112:tid 392] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Nov 21 22:12:19.112517 2024] [ssl:warn] [pid 5112:tid 392] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Nov 21 22:12:19.216054 2024] [mpm_winnt:notice] [pid 5112:tid 392] AH00354: Child: Starting 150 worker threads.
+[Sat Nov 23 21:15:23.386825 2024] [ssl:warn] [pid 19208:tid 380] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Nov 23 21:15:23.463555 2024] [core:warn] [pid 19208:tid 380] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sat Nov 23 21:15:23.472383 2024] [ssl:warn] [pid 19208:tid 380] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Nov 23 21:15:24.335416 2024] [mpm_winnt:notice] [pid 19208:tid 380] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Sat Nov 23 21:15:24.335416 2024] [mpm_winnt:notice] [pid 19208:tid 380] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Sat Nov 23 21:15:24.335416 2024] [core:notice] [pid 19208:tid 380] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Sat Nov 23 21:15:24.516520 2024] [mpm_winnt:notice] [pid 19208:tid 380] AH00418: Parent: Created child process 19968
+[Sat Nov 23 21:15:25.165343 2024] [ssl:warn] [pid 19968:tid 396] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Nov 23 21:15:25.225163 2024] [ssl:warn] [pid 19968:tid 396] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Nov 23 21:15:25.285512 2024] [mpm_winnt:notice] [pid 19968:tid 396] AH00354: Child: Starting 150 worker threads.
+[Sun Nov 24 20:52:47.470072 2024] [ssl:warn] [pid 31592:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Nov 24 20:52:47.526932 2024] [core:warn] [pid 31592:tid 368] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sun Nov 24 20:52:47.526932 2024] [ssl:warn] [pid 31592:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Nov 24 20:52:48.087778 2024] [mpm_winnt:notice] [pid 31592:tid 368] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Sun Nov 24 20:52:48.087778 2024] [mpm_winnt:notice] [pid 31592:tid 368] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Sun Nov 24 20:52:48.087778 2024] [core:notice] [pid 31592:tid 368] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Sun Nov 24 20:52:48.095115 2024] [mpm_winnt:notice] [pid 31592:tid 368] AH00418: Parent: Created child process 22008
+[Sun Nov 24 20:52:48.642910 2024] [ssl:warn] [pid 22008:tid 384] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Nov 24 20:52:48.706256 2024] [ssl:warn] [pid 22008:tid 384] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Nov 24 20:52:48.752743 2024] [mpm_winnt:notice] [pid 22008:tid 384] AH00354: Child: Starting 150 worker threads.
+[Tue Nov 26 15:49:11.641036 2024] [ssl:warn] [pid 9440:tid 388] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Nov 26 15:49:11.749439 2024] [core:warn] [pid 9440:tid 388] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Tue Nov 26 15:49:11.752388 2024] [ssl:warn] [pid 9440:tid 388] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Nov 26 15:49:12.908021 2024] [mpm_winnt:notice] [pid 9440:tid 388] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Tue Nov 26 15:49:12.908021 2024] [mpm_winnt:notice] [pid 9440:tid 388] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Tue Nov 26 15:49:12.908021 2024] [core:notice] [pid 9440:tid 388] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Tue Nov 26 15:49:12.930391 2024] [mpm_winnt:notice] [pid 9440:tid 388] AH00418: Parent: Created child process 11816
+[Tue Nov 26 15:49:13.626297 2024] [ssl:warn] [pid 11816:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Nov 26 15:49:13.784297 2024] [ssl:warn] [pid 11816:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Nov 26 15:49:13.903196 2024] [mpm_winnt:notice] [pid 11816:tid 368] AH00354: Child: Starting 150 worker threads.
+[Wed Nov 27 18:07:02.757290 2024] [ssl:warn] [pid 22000:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 27 18:07:02.871548 2024] [core:warn] [pid 22000:tid 368] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Nov 27 18:07:02.887177 2024] [ssl:warn] [pid 22000:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 27 18:07:03.758630 2024] [mpm_winnt:notice] [pid 22000:tid 368] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Wed Nov 27 18:07:03.758630 2024] [mpm_winnt:notice] [pid 22000:tid 368] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Wed Nov 27 18:07:03.758630 2024] [core:notice] [pid 22000:tid 368] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Wed Nov 27 18:07:03.767638 2024] [mpm_winnt:notice] [pid 22000:tid 368] AH00418: Parent: Created child process 19280
+[Wed Nov 27 18:07:04.569928 2024] [ssl:warn] [pid 19280:tid 380] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 27 18:07:04.679692 2024] [ssl:warn] [pid 19280:tid 380] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Nov 27 18:07:04.994567 2024] [mpm_winnt:notice] [pid 19280:tid 380] AH00354: Child: Starting 150 worker threads.
+[Thu Nov 28 10:33:41.468005 2024] [ssl:warn] [pid 19704:tid 392] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Nov 28 10:33:41.593382 2024] [core:warn] [pid 19704:tid 392] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Nov 28 10:33:41.593382 2024] [ssl:warn] [pid 19704:tid 392] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Nov 28 10:33:41.797271 2024] [mpm_winnt:notice] [pid 19704:tid 392] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Thu Nov 28 10:33:41.797271 2024] [mpm_winnt:notice] [pid 19704:tid 392] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Thu Nov 28 10:33:41.797271 2024] [core:notice] [pid 19704:tid 392] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Thu Nov 28 10:33:41.819900 2024] [mpm_winnt:notice] [pid 19704:tid 392] AH00418: Parent: Created child process 1812
+[Thu Nov 28 10:33:42.677226 2024] [ssl:warn] [pid 1812:tid 364] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Nov 28 10:33:42.802600 2024] [ssl:warn] [pid 1812:tid 364] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Nov 28 10:33:42.896738 2024] [mpm_winnt:notice] [pid 1812:tid 364] AH00354: Child: Starting 150 worker threads.
+[Thu Nov 28 20:01:56.429387 2024] [ssl:warn] [pid 23456:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Nov 28 20:01:56.554763 2024] [core:warn] [pid 23456:tid 372] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Nov 28 20:01:56.570384 2024] [ssl:warn] [pid 23456:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Nov 28 20:01:56.946906 2024] [mpm_winnt:notice] [pid 23456:tid 372] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Thu Nov 28 20:01:56.946906 2024] [mpm_winnt:notice] [pid 23456:tid 372] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Thu Nov 28 20:01:56.946906 2024] [core:notice] [pid 23456:tid 372] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Thu Nov 28 20:01:56.962531 2024] [mpm_winnt:notice] [pid 23456:tid 372] AH00418: Parent: Created child process 25904
+[Thu Nov 28 20:01:58.313926 2024] [ssl:warn] [pid 25904:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Nov 28 20:01:58.423691 2024] [ssl:warn] [pid 25904:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Nov 28 20:01:58.549052 2024] [mpm_winnt:notice] [pid 25904:tid 368] AH00354: Child: Starting 150 worker threads.
+[Wed Dec 04 10:08:31.109689 2024] [ssl:warn] [pid 19268:tid 388] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 04 10:08:31.199421 2024] [core:warn] [pid 19268:tid 388] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Dec 04 10:08:31.202974 2024] [ssl:warn] [pid 19268:tid 388] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 04 10:08:32.068502 2024] [mpm_winnt:notice] [pid 19268:tid 388] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Wed Dec 04 10:08:32.068502 2024] [mpm_winnt:notice] [pid 19268:tid 388] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Wed Dec 04 10:08:32.068502 2024] [core:notice] [pid 19268:tid 388] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Wed Dec 04 10:08:32.098428 2024] [mpm_winnt:notice] [pid 19268:tid 388] AH00418: Parent: Created child process 21396
+[Wed Dec 04 10:08:32.439201 2024] [ssl:warn] [pid 21396:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 04 10:08:32.490818 2024] [ssl:warn] [pid 21396:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 04 10:08:32.561506 2024] [mpm_winnt:notice] [pid 21396:tid 368] AH00354: Child: Starting 150 worker threads.
+[Wed Dec 04 17:00:15.465052 2024] [ssl:warn] [pid 22056:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 04 17:00:15.531202 2024] [core:warn] [pid 22056:tid 372] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Dec 04 17:00:15.536077 2024] [ssl:warn] [pid 22056:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 04 17:00:16.446314 2024] [mpm_winnt:notice] [pid 22056:tid 372] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Wed Dec 04 17:00:16.446314 2024] [mpm_winnt:notice] [pid 22056:tid 372] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Wed Dec 04 17:00:16.446314 2024] [core:notice] [pid 22056:tid 372] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Wed Dec 04 17:00:16.456909 2024] [mpm_winnt:notice] [pid 22056:tid 372] AH00418: Parent: Created child process 21200
+[Wed Dec 04 17:00:16.771649 2024] [ssl:warn] [pid 21200:tid 204] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 04 17:00:16.836014 2024] [ssl:warn] [pid 21200:tid 204] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 04 17:00:16.898606 2024] [mpm_winnt:notice] [pid 21200:tid 204] AH00354: Child: Starting 150 worker threads.
+[Thu Dec 05 09:24:50.992777 2024] [ssl:warn] [pid 15808:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 05 09:24:51.217177 2024] [core:warn] [pid 15808:tid 372] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Dec 05 09:24:51.225156 2024] [ssl:warn] [pid 15808:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 05 09:24:52.600915 2024] [mpm_winnt:notice] [pid 15808:tid 372] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Thu Dec 05 09:24:52.600915 2024] [mpm_winnt:notice] [pid 15808:tid 372] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Thu Dec 05 09:24:52.601912 2024] [core:notice] [pid 15808:tid 372] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Thu Dec 05 09:24:52.615875 2024] [mpm_winnt:notice] [pid 15808:tid 372] AH00418: Parent: Created child process 10320
+[Thu Dec 05 09:24:53.576449 2024] [ssl:warn] [pid 10320:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 05 09:24:53.688174 2024] [ssl:warn] [pid 10320:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 05 09:24:53.787929 2024] [mpm_winnt:notice] [pid 10320:tid 368] AH00354: Child: Starting 150 worker threads.
+[Thu Dec 05 18:00:49.622772 2024] [ssl:warn] [pid 15056:tid 188] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 05 18:00:49.688791 2024] [core:warn] [pid 15056:tid 188] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Dec 05 18:00:49.691137 2024] [ssl:warn] [pid 15056:tid 188] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 05 18:00:49.850755 2024] [mpm_winnt:notice] [pid 15056:tid 188] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Thu Dec 05 18:00:49.850755 2024] [mpm_winnt:notice] [pid 15056:tid 188] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Thu Dec 05 18:00:49.850755 2024] [core:notice] [pid 15056:tid 188] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Thu Dec 05 18:00:49.855987 2024] [mpm_winnt:notice] [pid 15056:tid 188] AH00418: Parent: Created child process 21964
+[Thu Dec 05 18:00:50.287232 2024] [ssl:warn] [pid 21964:tid 396] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 05 18:00:50.350131 2024] [ssl:warn] [pid 21964:tid 396] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 05 18:00:50.408204 2024] [mpm_winnt:notice] [pid 21964:tid 396] AH00354: Child: Starting 150 worker threads.
+[Thu Dec 05 22:33:48.173015 2024] [mpm_winnt:crit] [pid 21964:tid 396] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Thu Dec 05 22:58:46.144524 2024] [ssl:warn] [pid 12900:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 05 22:58:46.238252 2024] [core:warn] [pid 12900:tid 372] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Dec 05 22:58:46.253874 2024] [ssl:warn] [pid 12900:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 05 22:58:47.472337 2024] [mpm_winnt:notice] [pid 12900:tid 372] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Thu Dec 05 22:58:47.472337 2024] [mpm_winnt:notice] [pid 12900:tid 372] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Thu Dec 05 22:58:47.472337 2024] [core:notice] [pid 12900:tid 372] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Thu Dec 05 22:58:47.487958 2024] [mpm_winnt:notice] [pid 12900:tid 372] AH00418: Parent: Created child process 14828
+[Thu Dec 05 22:58:49.035113 2024] [ssl:warn] [pid 14828:tid 384] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 05 22:58:49.175705 2024] [ssl:warn] [pid 14828:tid 384] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 05 22:58:49.646307 2024] [mpm_winnt:notice] [pid 14828:tid 384] AH00354: Child: Starting 150 worker threads.
+[Fri Dec 06 12:39:37.465298 2024] [ssl:warn] [pid 5088:tid 392] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Dec 06 12:39:37.637941 2024] [core:warn] [pid 5088:tid 392] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Fri Dec 06 12:39:37.653563 2024] [ssl:warn] [pid 5088:tid 392] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Dec 06 12:39:37.841424 2024] [mpm_winnt:notice] [pid 5088:tid 392] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Fri Dec 06 12:39:37.841424 2024] [mpm_winnt:notice] [pid 5088:tid 392] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Fri Dec 06 12:39:37.841424 2024] [core:notice] [pid 5088:tid 392] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Fri Dec 06 12:39:37.857043 2024] [mpm_winnt:notice] [pid 5088:tid 392] AH00418: Parent: Created child process 20956
+[Fri Dec 06 12:39:38.998307 2024] [ssl:warn] [pid 20956:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Dec 06 12:39:39.076417 2024] [ssl:warn] [pid 20956:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Dec 06 12:39:39.154520 2024] [mpm_winnt:notice] [pid 20956:tid 372] AH00354: Child: Starting 150 worker threads.
+[Sat Dec 07 13:12:36.561231 2024] [ssl:warn] [pid 9476:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Dec 07 13:12:36.644930 2024] [core:warn] [pid 9476:tid 372] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sat Dec 07 13:12:36.652340 2024] [ssl:warn] [pid 9476:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Dec 07 13:12:37.462860 2024] [mpm_winnt:notice] [pid 9476:tid 372] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Sat Dec 07 13:12:37.462860 2024] [mpm_winnt:notice] [pid 9476:tid 372] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Sat Dec 07 13:12:37.462860 2024] [core:notice] [pid 9476:tid 372] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Sat Dec 07 13:12:37.477816 2024] [mpm_winnt:notice] [pid 9476:tid 372] AH00418: Parent: Created child process 27504
+[Sat Dec 07 13:12:38.070249 2024] [ssl:warn] [pid 27504:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Dec 07 13:12:38.155288 2024] [ssl:warn] [pid 27504:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Dec 07 13:12:38.223260 2024] [mpm_winnt:notice] [pid 27504:tid 368] AH00354: Child: Starting 150 worker threads.
+[Sun Dec 08 14:15:19.690706 2024] [ssl:warn] [pid 27264:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Dec 08 14:15:19.755424 2024] [core:warn] [pid 27264:tid 372] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sun Dec 08 14:15:19.770149 2024] [ssl:warn] [pid 27264:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Dec 08 14:15:19.882851 2024] [mpm_winnt:notice] [pid 27264:tid 372] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Sun Dec 08 14:15:19.882851 2024] [mpm_winnt:notice] [pid 27264:tid 372] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Sun Dec 08 14:15:19.882851 2024] [core:notice] [pid 27264:tid 372] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Sun Dec 08 14:15:19.897658 2024] [mpm_winnt:notice] [pid 27264:tid 372] AH00418: Parent: Created child process 5084
+[Sun Dec 08 14:15:20.563968 2024] [ssl:warn] [pid 5084:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Dec 08 14:15:20.633473 2024] [ssl:warn] [pid 5084:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Dec 08 14:15:20.703254 2024] [mpm_winnt:notice] [pid 5084:tid 368] AH00354: Child: Starting 150 worker threads.
+[Sun Dec 08 23:45:58.118398 2024] [ssl:warn] [pid 12756:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Dec 08 23:45:58.181466 2024] [core:warn] [pid 12756:tid 372] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sun Dec 08 23:45:58.198234 2024] [ssl:warn] [pid 12756:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Dec 08 23:45:58.876146 2024] [mpm_winnt:notice] [pid 12756:tid 372] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Sun Dec 08 23:45:58.876146 2024] [mpm_winnt:notice] [pid 12756:tid 372] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Sun Dec 08 23:45:58.876146 2024] [core:notice] [pid 12756:tid 372] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Sun Dec 08 23:45:58.882257 2024] [mpm_winnt:notice] [pid 12756:tid 372] AH00418: Parent: Created child process 13440
+[Sun Dec 08 23:45:59.337290 2024] [ssl:warn] [pid 13440:tid 384] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Dec 08 23:45:59.397387 2024] [ssl:warn] [pid 13440:tid 384] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Dec 08 23:45:59.449908 2024] [mpm_winnt:notice] [pid 13440:tid 384] AH00354: Child: Starting 150 worker threads.
+[Mon Dec 09 15:37:18.927783 2024] [ssl:warn] [pid 13480:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 09 15:37:19.050482 2024] [core:warn] [pid 13480:tid 372] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Dec 09 15:37:19.057464 2024] [ssl:warn] [pid 13480:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 09 15:37:19.199384 2024] [mpm_winnt:notice] [pid 13480:tid 372] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Mon Dec 09 15:37:19.199384 2024] [mpm_winnt:notice] [pid 13480:tid 372] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Dec 09 15:37:19.199384 2024] [core:notice] [pid 13480:tid 372] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Mon Dec 09 15:37:19.215003 2024] [mpm_winnt:notice] [pid 13480:tid 372] AH00418: Parent: Created child process 7964
+[Mon Dec 09 15:37:21.397296 2024] [ssl:warn] [pid 7964:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 09 15:37:21.586674 2024] [ssl:warn] [pid 7964:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 09 15:37:21.894586 2024] [mpm_winnt:notice] [pid 7964:tid 372] AH00354: Child: Starting 150 worker threads.
+[Tue Dec 10 10:10:13.426355 2024] [ssl:warn] [pid 5856:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 10 10:10:13.678983 2024] [core:warn] [pid 5856:tid 372] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Tue Dec 10 10:10:13.694603 2024] [ssl:warn] [pid 5856:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 10 10:10:16.498073 2024] [mpm_winnt:notice] [pid 5856:tid 372] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Tue Dec 10 10:10:16.498073 2024] [mpm_winnt:notice] [pid 5856:tid 372] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Tue Dec 10 10:10:16.498073 2024] [core:notice] [pid 5856:tid 372] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Tue Dec 10 10:10:16.498073 2024] [mpm_winnt:notice] [pid 5856:tid 372] AH00418: Parent: Created child process 24060
+[Tue Dec 10 10:10:18.614529 2024] [ssl:warn] [pid 24060:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 10 10:10:19.307360 2024] [ssl:warn] [pid 24060:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 10 10:10:19.472458 2024] [mpm_winnt:notice] [pid 24060:tid 368] AH00354: Child: Starting 150 worker threads.
+[Tue Dec 10 11:13:00.569743 2024] [ssl:warn] [pid 16196:tid 404] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 10 11:13:00.679092 2024] [core:warn] [pid 16196:tid 404] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Tue Dec 10 11:13:00.694714 2024] [ssl:warn] [pid 16196:tid 404] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 10 11:13:00.804065 2024] [mpm_winnt:notice] [pid 16196:tid 404] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Tue Dec 10 11:13:00.804065 2024] [mpm_winnt:notice] [pid 16196:tid 404] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Tue Dec 10 11:13:00.804065 2024] [core:notice] [pid 16196:tid 404] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Tue Dec 10 11:13:00.804065 2024] [mpm_winnt:notice] [pid 16196:tid 404] AH00418: Parent: Created child process 25924
+[Tue Dec 10 11:13:01.741343 2024] [ssl:warn] [pid 25924:tid 392] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 10 11:13:01.850691 2024] [ssl:warn] [pid 25924:tid 392] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 10 11:13:01.944421 2024] [mpm_winnt:notice] [pid 25924:tid 392] AH00354: Child: Starting 150 worker threads.
+[Tue Dec 10 20:24:47.509701 2024] [ssl:warn] [pid 7732:tid 384] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 10 20:24:47.603428 2024] [core:warn] [pid 7732:tid 384] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Tue Dec 10 20:24:47.603428 2024] [ssl:warn] [pid 7732:tid 384] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 10 20:24:48.478622 2024] [mpm_winnt:notice] [pid 7732:tid 384] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Tue Dec 10 20:24:48.478622 2024] [mpm_winnt:notice] [pid 7732:tid 384] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Tue Dec 10 20:24:48.478622 2024] [core:notice] [pid 7732:tid 384] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Tue Dec 10 20:24:48.509865 2024] [mpm_winnt:notice] [pid 7732:tid 384] AH00418: Parent: Created child process 11852
+[Tue Dec 10 20:24:50.150910 2024] [ssl:warn] [pid 11852:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 10 20:24:50.353985 2024] [ssl:warn] [pid 11852:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 10 20:24:50.541441 2024] [mpm_winnt:notice] [pid 11852:tid 368] AH00354: Child: Starting 150 worker threads.
+[Wed Dec 11 11:04:25.396448 2024] [ssl:warn] [pid 9924:tid 388] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 11 11:04:25.474321 2024] [core:warn] [pid 9924:tid 388] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Dec 11 11:04:25.482946 2024] [ssl:warn] [pid 9924:tid 388] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 11 11:04:26.144561 2024] [mpm_winnt:notice] [pid 9924:tid 388] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Wed Dec 11 11:04:26.144561 2024] [mpm_winnt:notice] [pid 9924:tid 388] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Wed Dec 11 11:04:26.144561 2024] [core:notice] [pid 9924:tid 388] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Wed Dec 11 11:04:26.152054 2024] [mpm_winnt:notice] [pid 9924:tid 388] AH00418: Parent: Created child process 18952
+[Wed Dec 11 11:04:26.504649 2024] [ssl:warn] [pid 18952:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 11 11:04:26.563809 2024] [ssl:warn] [pid 18952:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 11 11:04:26.613749 2024] [mpm_winnt:notice] [pid 18952:tid 372] AH00354: Child: Starting 150 worker threads.
+[Wed Dec 11 17:03:46.417894 2024] [ssl:warn] [pid 14260:tid 404] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 11 17:03:46.511621 2024] [core:warn] [pid 14260:tid 404] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Dec 11 17:03:46.527243 2024] [ssl:warn] [pid 14260:tid 404] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 11 17:03:46.699077 2024] [mpm_winnt:notice] [pid 14260:tid 404] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Wed Dec 11 17:03:46.699077 2024] [mpm_winnt:notice] [pid 14260:tid 404] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Wed Dec 11 17:03:46.699077 2024] [core:notice] [pid 14260:tid 404] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Wed Dec 11 17:03:46.714700 2024] [mpm_winnt:notice] [pid 14260:tid 404] AH00418: Parent: Created child process 13228
+[Wed Dec 11 17:03:47.575074 2024] [ssl:warn] [pid 13228:tid 408] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 11 17:03:47.684422 2024] [ssl:warn] [pid 13228:tid 408] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 11 17:03:47.778951 2024] [mpm_winnt:notice] [pid 13228:tid 408] AH00354: Child: Starting 150 worker threads.
+[Wed Dec 11 21:07:55.651870 2024] [ssl:warn] [pid 23332:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 11 21:07:55.699482 2024] [core:warn] [pid 23332:tid 372] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Dec 11 21:07:55.715047 2024] [ssl:warn] [pid 23332:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 11 21:07:55.844981 2024] [mpm_winnt:notice] [pid 23332:tid 372] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Wed Dec 11 21:07:55.844981 2024] [mpm_winnt:notice] [pid 23332:tid 372] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Wed Dec 11 21:07:55.844981 2024] [core:notice] [pid 23332:tid 372] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Wed Dec 11 21:07:55.859883 2024] [mpm_winnt:notice] [pid 23332:tid 372] AH00418: Parent: Created child process 16052
+[Wed Dec 11 21:07:56.251850 2024] [ssl:warn] [pid 16052:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 11 21:07:56.299200 2024] [ssl:warn] [pid 16052:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 11 21:07:56.357273 2024] [mpm_winnt:notice] [pid 16052:tid 368] AH00354: Child: Starting 150 worker threads.
+[Thu Dec 12 13:22:57.916076 2024] [ssl:warn] [pid 13832:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 12 13:22:58.041047 2024] [core:warn] [pid 13832:tid 372] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Dec 12 13:22:58.056669 2024] [ssl:warn] [pid 13832:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 12 13:22:58.416756 2024] [mpm_winnt:notice] [pid 13832:tid 372] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Thu Dec 12 13:22:58.416756 2024] [mpm_winnt:notice] [pid 13832:tid 372] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Thu Dec 12 13:22:58.416756 2024] [core:notice] [pid 13832:tid 372] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Thu Dec 12 13:22:58.542125 2024] [mpm_winnt:notice] [pid 13832:tid 372] AH00418: Parent: Created child process 11560
+[Thu Dec 12 13:23:00.602092 2024] [ssl:warn] [pid 11560:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 12 13:23:00.763671 2024] [ssl:warn] [pid 11560:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 12 13:23:00.944766 2024] [mpm_winnt:notice] [pid 11560:tid 372] AH00354: Child: Starting 150 worker threads.
+[Fri Dec 13 18:16:09.236445 2024] [ssl:warn] [pid 22048:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Dec 13 18:16:09.307402 2024] [core:warn] [pid 22048:tid 372] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Fri Dec 13 18:16:09.307402 2024] [ssl:warn] [pid 22048:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Dec 13 18:16:10.045484 2024] [mpm_winnt:notice] [pid 22048:tid 372] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Fri Dec 13 18:16:10.045484 2024] [mpm_winnt:notice] [pid 22048:tid 372] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Fri Dec 13 18:16:10.045484 2024] [core:notice] [pid 22048:tid 372] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Fri Dec 13 18:16:10.070754 2024] [mpm_winnt:notice] [pid 22048:tid 372] AH00418: Parent: Created child process 6484
+[Fri Dec 13 18:16:10.564407 2024] [ssl:warn] [pid 6484:tid 396] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Dec 13 18:16:10.639402 2024] [ssl:warn] [pid 6484:tid 396] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Dec 13 18:16:10.701022 2024] [mpm_winnt:notice] [pid 6484:tid 396] AH00354: Child: Starting 150 worker threads.
+[Sat Dec 14 12:06:49.977275 2024] [ssl:warn] [pid 8580:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Dec 14 12:06:50.043245 2024] [core:warn] [pid 8580:tid 372] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sat Dec 14 12:06:50.046838 2024] [ssl:warn] [pid 8580:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Dec 14 12:06:50.626375 2024] [mpm_winnt:notice] [pid 8580:tid 372] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Sat Dec 14 12:06:50.626375 2024] [mpm_winnt:notice] [pid 8580:tid 372] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Sat Dec 14 12:06:50.626375 2024] [core:notice] [pid 8580:tid 372] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Sat Dec 14 12:06:50.643868 2024] [mpm_winnt:notice] [pid 8580:tid 372] AH00418: Parent: Created child process 13116
+[Sat Dec 14 12:06:51.125817 2024] [ssl:warn] [pid 13116:tid 388] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Dec 14 12:06:51.184937 2024] [ssl:warn] [pid 13116:tid 388] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat Dec 14 12:06:51.226745 2024] [mpm_winnt:notice] [pid 13116:tid 388] AH00354: Child: Starting 150 worker threads.
+[Sat Dec 14 22:44:55.039690 2024] [mpm_winnt:crit] [pid 13116:tid 388] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Sun Dec 15 09:57:52.970361 2024] [ssl:warn] [pid 30020:tid 376] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Dec 15 09:57:53.111747 2024] [core:warn] [pid 30020:tid 376] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sun Dec 15 09:57:53.117423 2024] [ssl:warn] [pid 30020:tid 376] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Dec 15 09:57:53.311414 2024] [mpm_winnt:notice] [pid 30020:tid 376] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Sun Dec 15 09:57:53.311414 2024] [mpm_winnt:notice] [pid 30020:tid 376] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Sun Dec 15 09:57:53.311414 2024] [core:notice] [pid 30020:tid 376] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Sun Dec 15 09:57:53.314922 2024] [mpm_winnt:notice] [pid 30020:tid 376] AH00418: Parent: Created child process 26596
+[Sun Dec 15 09:57:53.868751 2024] [ssl:warn] [pid 26596:tid 396] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Dec 15 09:57:53.938092 2024] [ssl:warn] [pid 26596:tid 396] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Dec 15 09:57:54.184679 2024] [mpm_winnt:notice] [pid 26596:tid 396] AH00354: Child: Starting 150 worker threads.
+[Sun Dec 15 21:14:40.776290 2024] [ssl:warn] [pid 25472:tid 376] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Dec 15 21:14:40.850657 2024] [core:warn] [pid 25472:tid 376] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sun Dec 15 21:14:40.855899 2024] [ssl:warn] [pid 25472:tid 376] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Dec 15 21:14:41.641001 2024] [mpm_winnt:notice] [pid 25472:tid 376] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Sun Dec 15 21:14:41.641001 2024] [mpm_winnt:notice] [pid 25472:tid 376] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Sun Dec 15 21:14:41.641001 2024] [core:notice] [pid 25472:tid 376] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Sun Dec 15 21:14:41.645393 2024] [mpm_winnt:notice] [pid 25472:tid 376] AH00418: Parent: Created child process 17752
+[Sun Dec 15 21:14:42.020641 2024] [ssl:warn] [pid 17752:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Dec 15 21:14:42.074608 2024] [ssl:warn] [pid 17752:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Dec 15 21:14:42.121359 2024] [mpm_winnt:notice] [pid 17752:tid 368] AH00354: Child: Starting 150 worker threads.
+[Mon Dec 16 17:17:38.979118 2024] [ssl:warn] [pid 31580:tid 376] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 16 17:17:39.081117 2024] [core:warn] [pid 31580:tid 376] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Dec 16 17:17:39.083329 2024] [ssl:warn] [pid 31580:tid 376] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 16 17:17:39.216544 2024] [mpm_winnt:notice] [pid 31580:tid 376] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Mon Dec 16 17:17:39.216544 2024] [mpm_winnt:notice] [pid 31580:tid 376] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Dec 16 17:17:39.216544 2024] [core:notice] [pid 31580:tid 376] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Mon Dec 16 17:17:39.237332 2024] [mpm_winnt:notice] [pid 31580:tid 376] AH00418: Parent: Created child process 14644
+[Mon Dec 16 17:17:39.941433 2024] [ssl:warn] [pid 14644:tid 392] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 16 17:17:40.021176 2024] [ssl:warn] [pid 14644:tid 392] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 16 17:17:40.089626 2024] [mpm_winnt:notice] [pid 14644:tid 392] AH00354: Child: Starting 150 worker threads.
+[Mon Dec 16 21:40:12.305406 2024] [ssl:warn] [pid 14780:tid 376] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 16 21:40:12.452897 2024] [core:warn] [pid 14780:tid 376] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Dec 16 21:40:12.455178 2024] [ssl:warn] [pid 14780:tid 376] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 16 21:40:13.422159 2024] [mpm_winnt:notice] [pid 14780:tid 376] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Mon Dec 16 21:40:13.422159 2024] [mpm_winnt:notice] [pid 14780:tid 376] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Dec 16 21:40:13.422159 2024] [core:notice] [pid 14780:tid 376] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Mon Dec 16 21:40:13.437772 2024] [mpm_winnt:notice] [pid 14780:tid 376] AH00418: Parent: Created child process 30028
+[Mon Dec 16 21:40:14.406962 2024] [ssl:warn] [pid 30028:tid 400] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 16 21:40:14.531932 2024] [ssl:warn] [pid 30028:tid 400] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 16 21:40:14.641282 2024] [mpm_winnt:notice] [pid 30028:tid 400] AH00354: Child: Starting 150 worker threads.
+[Tue Dec 17 18:33:24.217541 2024] [ssl:warn] [pid 25356:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 17 18:33:24.326887 2024] [core:warn] [pid 25356:tid 372] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Tue Dec 17 18:33:24.326887 2024] [ssl:warn] [pid 25356:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 17 18:33:24.451858 2024] [mpm_winnt:notice] [pid 25356:tid 372] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Tue Dec 17 18:33:24.451858 2024] [mpm_winnt:notice] [pid 25356:tid 372] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Tue Dec 17 18:33:24.451858 2024] [core:notice] [pid 25356:tid 372] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Tue Dec 17 18:33:24.467479 2024] [mpm_winnt:notice] [pid 25356:tid 372] AH00418: Parent: Created child process 8420
+[Tue Dec 17 18:33:25.483271 2024] [ssl:warn] [pid 8420:tid 392] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 17 18:33:25.655100 2024] [ssl:warn] [pid 8420:tid 392] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 17 18:33:25.780071 2024] [mpm_winnt:notice] [pid 8420:tid 392] AH00354: Child: Starting 150 worker threads.
+[Tue Dec 17 22:56:30.701386 2024] [ssl:warn] [pid 12508:tid 376] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 17 22:56:31.154472 2024] [core:warn] [pid 12508:tid 376] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Tue Dec 17 22:56:31.173072 2024] [ssl:warn] [pid 12508:tid 376] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 17 22:56:34.605287 2024] [mpm_winnt:notice] [pid 12508:tid 376] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Tue Dec 17 22:56:34.605287 2024] [mpm_winnt:notice] [pid 12508:tid 376] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Tue Dec 17 22:56:34.605287 2024] [core:notice] [pid 12508:tid 376] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Tue Dec 17 22:56:34.635987 2024] [mpm_winnt:notice] [pid 12508:tid 376] AH00418: Parent: Created child process 13072
+[Tue Dec 17 22:56:38.776096 2024] [ssl:warn] [pid 13072:tid 396] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 17 22:56:38.905173 2024] [ssl:warn] [pid 13072:tid 396] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 17 22:56:39.007662 2024] [mpm_winnt:notice] [pid 13072:tid 396] AH00354: Child: Starting 150 worker threads.
+[Wed Dec 18 18:04:00.008611 2024] [ssl:warn] [pid 27316:tid 396] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 18 18:04:00.085207 2024] [core:warn] [pid 27316:tid 396] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Dec 18 18:04:00.088904 2024] [ssl:warn] [pid 27316:tid 396] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 18 18:04:00.687019 2024] [mpm_winnt:notice] [pid 27316:tid 396] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Wed Dec 18 18:04:00.687019 2024] [mpm_winnt:notice] [pid 27316:tid 396] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Wed Dec 18 18:04:00.687019 2024] [core:notice] [pid 27316:tid 396] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Wed Dec 18 18:04:00.694805 2024] [mpm_winnt:notice] [pid 27316:tid 396] AH00418: Parent: Created child process 10204
+[Wed Dec 18 18:04:01.115127 2024] [ssl:warn] [pid 10204:tid 392] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 18 18:04:01.169375 2024] [ssl:warn] [pid 10204:tid 392] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 18 18:04:01.225950 2024] [mpm_winnt:notice] [pid 10204:tid 392] AH00354: Child: Starting 150 worker threads.
+[Thu Dec 19 14:13:18.953165 2024] [ssl:warn] [pid 15016:tid 376] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 19 14:13:19.062810 2024] [core:warn] [pid 15016:tid 376] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Dec 19 14:13:19.078832 2024] [ssl:warn] [pid 15016:tid 376] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 19 14:13:20.414385 2024] [mpm_winnt:notice] [pid 15016:tid 376] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Thu Dec 19 14:13:20.414385 2024] [mpm_winnt:notice] [pid 15016:tid 376] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Thu Dec 19 14:13:20.414385 2024] [core:notice] [pid 15016:tid 376] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Thu Dec 19 14:13:20.649515 2024] [mpm_winnt:notice] [pid 15016:tid 376] AH00418: Parent: Created child process 4076
+[Thu Dec 19 14:13:27.435900 2024] [ssl:warn] [pid 4076:tid 384] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 19 14:13:27.712928 2024] [ssl:warn] [pid 4076:tid 384] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 19 14:13:28.464011 2024] [mpm_winnt:notice] [pid 4076:tid 384] AH00354: Child: Starting 150 worker threads.
+[Thu Dec 19 20:35:41.568749 2024] [ssl:warn] [pid 1912:tid 380] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 19 20:35:41.635821 2024] [core:warn] [pid 1912:tid 380] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Dec 19 20:35:41.639586 2024] [ssl:warn] [pid 1912:tid 380] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 19 20:35:42.413309 2024] [mpm_winnt:notice] [pid 1912:tid 380] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Thu Dec 19 20:35:42.413309 2024] [mpm_winnt:notice] [pid 1912:tid 380] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Thu Dec 19 20:35:42.413309 2024] [core:notice] [pid 1912:tid 380] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Thu Dec 19 20:35:42.422072 2024] [mpm_winnt:notice] [pid 1912:tid 380] AH00418: Parent: Created child process 1736
+[Thu Dec 19 20:35:42.759419 2024] [ssl:warn] [pid 1736:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 19 20:35:42.818694 2024] [ssl:warn] [pid 1736:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 19 20:35:42.877871 2024] [mpm_winnt:notice] [pid 1736:tid 368] AH00354: Child: Starting 150 worker threads.
+[Thu Dec 19 21:23:47.555516 2024] [ssl:warn] [pid 2992:tid 396] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 19 21:23:47.606326 2024] [core:warn] [pid 2992:tid 396] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Dec 19 21:23:47.613317 2024] [ssl:warn] [pid 2992:tid 396] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 19 21:23:47.666419 2024] [mpm_winnt:notice] [pid 2992:tid 396] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Thu Dec 19 21:23:47.666419 2024] [mpm_winnt:notice] [pid 2992:tid 396] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Thu Dec 19 21:23:47.666419 2024] [core:notice] [pid 2992:tid 396] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Thu Dec 19 21:23:47.668706 2024] [mpm_winnt:notice] [pid 2992:tid 396] AH00418: Parent: Created child process 4416
+[Thu Dec 19 21:23:47.996948 2024] [ssl:warn] [pid 4416:tid 388] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 19 21:23:48.042695 2024] [ssl:warn] [pid 4416:tid 388] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 19 21:23:48.092951 2024] [mpm_winnt:notice] [pid 4416:tid 388] AH00354: Child: Starting 150 worker threads.
+[Fri Dec 20 08:46:02.918661 2024] [ssl:warn] [pid 21664:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Dec 20 08:46:03.048368 2024] [core:warn] [pid 21664:tid 372] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Fri Dec 20 08:46:03.059507 2024] [ssl:warn] [pid 21664:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Dec 20 08:46:03.734171 2024] [mpm_winnt:notice] [pid 21664:tid 372] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Fri Dec 20 08:46:03.734171 2024] [mpm_winnt:notice] [pid 21664:tid 372] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Fri Dec 20 08:46:03.734171 2024] [core:notice] [pid 21664:tid 372] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Fri Dec 20 08:46:03.744460 2024] [mpm_winnt:notice] [pid 21664:tid 372] AH00418: Parent: Created child process 17560
+[Fri Dec 20 08:46:05.274351 2024] [ssl:warn] [pid 17560:tid 376] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Dec 20 08:46:05.548803 2024] [ssl:warn] [pid 17560:tid 376] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Dec 20 08:46:05.732387 2024] [mpm_winnt:notice] [pid 17560:tid 376] AH00354: Child: Starting 150 worker threads.
+[Sun Dec 22 18:03:51.756280 2024] [ssl:warn] [pid 22016:tid 392] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Dec 22 18:03:51.831343 2024] [core:warn] [pid 22016:tid 392] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sun Dec 22 18:03:51.837699 2024] [ssl:warn] [pid 22016:tid 392] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Dec 22 18:03:52.537018 2024] [mpm_winnt:notice] [pid 22016:tid 392] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Sun Dec 22 18:03:52.537018 2024] [mpm_winnt:notice] [pid 22016:tid 392] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Sun Dec 22 18:03:52.537018 2024] [core:notice] [pid 22016:tid 392] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Sun Dec 22 18:03:52.550986 2024] [mpm_winnt:notice] [pid 22016:tid 392] AH00418: Parent: Created child process 20680
+[Sun Dec 22 18:03:52.886577 2024] [ssl:warn] [pid 20680:tid 376] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Dec 22 18:03:52.943931 2024] [ssl:warn] [pid 20680:tid 376] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Dec 22 18:03:52.989809 2024] [mpm_winnt:notice] [pid 20680:tid 376] AH00354: Child: Starting 150 worker threads.
+[Mon Dec 23 14:00:56.249677 2024] [ssl:warn] [pid 19312:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 23 14:00:56.328685 2024] [core:warn] [pid 19312:tid 372] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Dec 23 14:00:56.328685 2024] [ssl:warn] [pid 19312:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 23 14:00:56.535115 2024] [mpm_winnt:notice] [pid 19312:tid 372] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Mon Dec 23 14:00:56.535115 2024] [mpm_winnt:notice] [pid 19312:tid 372] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Dec 23 14:00:56.535621 2024] [core:notice] [pid 19312:tid 372] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Mon Dec 23 14:00:56.538187 2024] [mpm_winnt:notice] [pid 19312:tid 372] AH00418: Parent: Created child process 17692
+[Mon Dec 23 14:00:57.509506 2024] [ssl:warn] [pid 17692:tid 384] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 23 14:00:57.620256 2024] [ssl:warn] [pid 17692:tid 384] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 23 14:00:57.798134 2024] [mpm_winnt:notice] [pid 17692:tid 384] AH00354: Child: Starting 150 worker threads.
+[Tue Dec 24 15:37:32.529004 2024] [ssl:warn] [pid 24552:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 24 15:37:32.613648 2024] [core:warn] [pid 24552:tid 372] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Tue Dec 24 15:37:32.620786 2024] [ssl:warn] [pid 24552:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 24 15:37:32.813569 2024] [mpm_winnt:notice] [pid 24552:tid 372] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Tue Dec 24 15:37:32.813569 2024] [mpm_winnt:notice] [pid 24552:tid 372] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Tue Dec 24 15:37:32.813569 2024] [core:notice] [pid 24552:tid 372] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Tue Dec 24 15:37:32.826231 2024] [mpm_winnt:notice] [pid 24552:tid 372] AH00418: Parent: Created child process 17304
+[Tue Dec 24 15:37:33.213589 2024] [ssl:warn] [pid 17304:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 24 15:37:33.287415 2024] [ssl:warn] [pid 17304:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 24 15:37:33.338310 2024] [mpm_winnt:notice] [pid 17304:tid 368] AH00354: Child: Starting 150 worker threads.
+[Wed Dec 25 13:53:47.871297 2024] [ssl:warn] [pid 21836:tid 388] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 25 13:53:47.949851 2024] [core:warn] [pid 21836:tid 388] AH00098: pid file C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Dec 25 13:53:47.950355 2024] [ssl:warn] [pid 21836:tid 388] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 25 13:53:48.790884 2024] [mpm_winnt:notice] [pid 21836:tid 388] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Wed Dec 25 13:53:48.790884 2024] [mpm_winnt:notice] [pid 21836:tid 388] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Wed Dec 25 13:53:48.790884 2024] [core:notice] [pid 21836:tid 388] AH00094: Command line: 'c:\\ecliipsse-workspace\\opencart_ecommerce_localhost\\xampp\\apache\\bin\\httpd.exe -d C:/ECLIIPSSE-WORKSPACE/OPENCART_ECOMMERCE_LOCALHOST/xampp/apache'
+[Wed Dec 25 13:53:48.806810 2024] [mpm_winnt:notice] [pid 21836:tid 388] AH00418: Parent: Created child process 23048
+[Wed Dec 25 13:53:49.257599 2024] [ssl:warn] [pid 23048:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 25 13:53:49.320377 2024] [ssl:warn] [pid 23048:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 25 13:53:49.383100 2024] [mpm_winnt:notice] [pid 23048:tid 368] AH00354: Child: Starting 150 worker threads.
